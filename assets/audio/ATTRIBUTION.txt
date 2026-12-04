@@ -1,0 +1,8 @@
+Background music — adaptation based on “Thinking and Tinkering” by Fablefly Music.
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+Edited for Slimdoku: softened high frequencies, added subtle warmth, and created a loop crossfade.
+
+SFX — Slimdoku original pack (2026-11-22).
+Light redesign from the prototype set; intended as a distinct cozy-slime / attic puzzle language, not a Kotodoku / Meowdoku soundalike.
+In-game files: public/assets/audio/sfx_*.ogg
+Sources / previous pack backup: Исходники/audio/
